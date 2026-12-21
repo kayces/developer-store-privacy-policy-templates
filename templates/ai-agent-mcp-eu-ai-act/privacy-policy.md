@@ -32,9 +32,9 @@ Documents you upload for Retrieval-Augmented Generation (RAG) are chunked and co
 
 Retention Schedule: User-uploaded workspace documents stored encrypted at rest until deleted by user.
 
-## MCP Server Transport, Credentials & Least Privilege
+## MCP Server Transport, OAuth 2.1 & Least Privilege
 
-When running as a local stdio MCP server, tool arguments and file operations execute locally within your environment and are transmitted externally only when a tool explicitly calls a configured remote API. For hosted remote MCP servers (Streamable HTTP / SSE), all tool traffic is encrypted with TLS, scoped to your OAuth or API token permissions, and never logs raw secret keys or bearer tokens.
+When running as a local stdio MCP server, tool arguments and file operations execute locally within your environment and are transmitted externally only when a tool explicitly calls a configured remote API. For hosted remote MCP servers (Streamable HTTP over HTTPS port 443), all tool traffic is encrypted with TLS, scoped to your OAuth or API token permissions, and never logs raw secret keys or bearer tokens.
 
 ## EU AI Act Article 50 Transparency Notice
 

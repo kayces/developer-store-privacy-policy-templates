@@ -1,0 +1,12 @@
+{
+  "google_play_data_safety_checklist": {
+    "app_name_referenced_on_page": "[Your Android App Name]",
+    "android_package_id": "com.example.yourandroidapp",
+    "allows_account_creation": true,
+    "in_app_deletion_path": "Settings -> Account -> Delete Account",
+    "web_deletion_url": "https://your-android-app.example.com/delete-account",
+    "supports_partial_data_deletion": true,
+    "data_encrypted_in_transit": true,
+    "true_permanent_deletion_not_freeze": true
+  }
+}

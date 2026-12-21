@@ -1,0 +1,25 @@
+{
+  "well_known_path": "/.well-known/oauth-protected-resource",
+  "rfc9728_metadata": {
+    "resource": "https://mcp.example.com/mcp",
+    "authorization_servers": [
+      "https://mcp.example.com"
+    ],
+    "scopes_supported": [
+      "mcp:tools:read",
+      "records:query"
+    ],
+    "bearer_methods_supported": [
+      "header"
+    ]
+  },
+  "example_tool_annotations": {
+    "name": "search_records",
+    "annotations": {
+      "title": "Search Workspace Records",
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "openWorldHint": false
+    }
+  }
+}

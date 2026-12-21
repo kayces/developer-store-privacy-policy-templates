@@ -17,13 +17,13 @@ When a merchant installs [Your Shopify App Name], we access only the data requir
 - Shopify Protected Customer Data (Level 1 & Level 2): Where required for core app functionality and explicitly approved by Shopify, we process minimized customer fields (such as customer ID, name, email, shipping address, or order line items) strictly to deliver the requested app feature. Protected Customer Data is encrypted at rest and never used for unauthorized marketing, profiling, or resale.
 - Billing Data: App subscriptions and usage charges are processed directly via the Shopify Billing API. We do not collect or store merchant payment card numbers.
 
-## Shopify Mandatory Privacy Webhooks (GDPR / CPRA Automation)
+## Shopify Mandatory Compliance Webhooks (GDPR / CPRA Automation)
 
-[Your Shopify App Name] implements and maintains verified HMAC-signed endpoints for all three Shopify Mandatory Privacy Webhooks:
+[Your Shopify App Name] implements and maintains verified HMAC-SHA256 signed endpoints configured in shopify.app.toml for all three Shopify Mandatory Compliance Webhooks:
 
 - customers/data_request: When a store customer requests a copy of their personal data via the merchant, we compile and deliver any stored customer records associated with that shop within 30 days.
 - customers/redact: When Shopify triggers a customer erasure request, we permanently delete or irreversibly anonymize all personal data belonging to that customer from our active databases within 30 days (unless legally required to retain specific billing/tax records).
-- shop/redact: Within 48 hours after a merchant uninstalls [Your Shopify App Name] and Shopify sends the shop/redact webhook, we permanently purge all store tokens, merchant configuration, and cached customer/order records associated with that shop.
+- shop/redact: Triggered 48 hours after a merchant uninstalls [Your Shopify App Name] (or closes the store); we permanently purge all store tokens, merchant configuration, and cached customer/order records associated with that shop.
 
 ## Data Retention & Sub-processors
 

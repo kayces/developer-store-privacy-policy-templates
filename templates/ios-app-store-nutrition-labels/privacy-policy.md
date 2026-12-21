@@ -21,7 +21,7 @@ Our data collection maps to store privacy categories as follows:
 
 [Your iOS App Name] does NOT track you across apps or websites owned by other companies, does NOT collect the iOS Advertising Identifier (IDFA) or Android Advertising ID for ad targeting, and does NOT share personal data with data brokers. This matches our App Store "Data Used to Track You: None" declaration.
 
-## Account & Data Deletion (App Store Guideline 5.1.1(v) & Play Policy)
+## Account & Data Deletion (Google Play Web URL & App Store Guideline 5.1.1(v))
 
 If [Your iOS App Name] supports account creation, you can permanently delete your account and associated personal data at any time via [https://your-ios-app.example.com/delete-account]. Upon confirmation, your account profile and personal records are permanently erased (excluding records we are legally required to retain for tax or fraud-prevention purposes, such as anonymized transaction receipts).
 
