@@ -1,6 +1,6 @@
 # AI Privacy Policy & Transparency Notice for [Your AI Agent / Custom GPT / MCP Server]
 
-*Last updated: 2026-12-20*
+*Last updated: 2026-12-21*
 
 ## Scope & Overview
 
