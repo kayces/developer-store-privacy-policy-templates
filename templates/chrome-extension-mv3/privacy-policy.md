@@ -1,6 +1,6 @@
 # Privacy Policy for [Your Chrome Extension Name]
 
-*Last updated: 2026-12-21*
+*Last updated: 2026-12-22*
 
 ## Overview & Single Purpose
 

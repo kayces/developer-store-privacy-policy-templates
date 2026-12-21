@@ -1,6 +1,6 @@
 # Bot & App Privacy Policy for [Your Discord Bot Name]
 
-*Last updated: 2026-12-21*
+*Last updated: 2026-12-22*
 
 ## Introduction
 

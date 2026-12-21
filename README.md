@@ -32,4 +32,4 @@ Five clean, drop-in **Markdown + standalone HTML** privacy policy templates engi
 
 **Not legal advice.** These templates are provided as general informational starting points for developers and do not create an attorney-client relationship. Platform rules and privacy laws change frequently; have a qualified attorney review policies for commercial or regulated apps.
 
-MIT License. Last synced: `2026-12-21`.
+MIT License. Last synced: `2026-12-22`.

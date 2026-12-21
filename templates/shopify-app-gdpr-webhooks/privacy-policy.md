@@ -1,6 +1,6 @@
 # Shopify App Privacy Policy for [Your Shopify App Name]
 
-*Last updated: 2026-12-21*
+*Last updated: 2026-12-22*
 
 ## Overview & Role as Data Processor
 
