@@ -1,6 +1,6 @@
 # Plugin & Workspace Integration Privacy Policy for [Your Figma / Obsidian / Notion Plugin]
 
-*Last updated: 2026-12-22*
+*Last updated: 2026-12-25*
 
 ## Scope & Plugin Sandbox Architecture
 

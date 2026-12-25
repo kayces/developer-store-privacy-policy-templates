@@ -1,6 +1,6 @@
 # WhatsApp Business & Meta Platform Privacy Policy for [Your WhatsApp / Meta Business App]
 
-*Last updated: 2026-12-22*
+*Last updated: 2026-12-25*
 
 ## Overview & Meta Platform Integration Scope
 

@@ -1,6 +1,6 @@
 # Mobile App Privacy Policy for [Your iOS App Name]
 
-*Last updated: 2026-12-22*
+*Last updated: 2026-12-25*
 
 ## Introduction
 

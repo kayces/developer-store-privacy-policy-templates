@@ -1,6 +1,6 @@
 # IDE & Editor Extension Privacy Policy for [Your VS Code / Cursor Extension Name]
 
-*Last updated: 2026-12-22*
+*Last updated: 2026-12-25*
 
 ## Scope & Marketplace Overview
 

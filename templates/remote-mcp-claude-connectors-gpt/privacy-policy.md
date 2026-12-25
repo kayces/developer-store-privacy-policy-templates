@@ -1,6 +1,6 @@
 # AI Privacy Policy & Transparency Notice for [Your Remote MCP Server / Connector]
 
-*Last updated: 2026-12-22*
+*Last updated: 2026-12-25*
 
 ## Scope & Overview
 
